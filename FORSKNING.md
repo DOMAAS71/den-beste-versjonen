@@ -1,0 +1,51 @@
+# Faglig grunnlag og begrensninger
+
+Kontrollert 14. desember 2026. Kildene nedenfor belyser enkeltprinsipper, ikke effekten av Den Beste Versjonen som helhet. Metodekombinasjonen, Verdilinsen, Regel 0, Beslutningstrappen, verdifaktor og adopsjonsreisen er Øyvin Domaas' rammeverk; lokal effekt må prøves og måles. Dette er en kort kildenote, ikke en systematisk litteraturgjennomgang.
+
+| Tema | Kilde og relevant funn/prinsipp | Overføring og begrensning |
+|---|---|---|
+| Dobbel læringssløyfe | Argyris, C. (1977). [Double Loop Learning in Organizations](https://hbr.org/1977/09/double-loop-learning-in-organizations). Harvard Business Review. Undersøk mål og styrende antakelser, ikke bare korriger avvik. | Regel 0 utfordrer behovet, ikke bare utførelsen. Konseptuell kobling, ikke verifisert effekt av trappen. |
+| Psykologisk trygghet | Edmondson, A. (1999). [Psychological Safety and Learning Behavior in Work Teams](https://doi.org/10.2307/2666999). Administrative Science Quarterly 44(2), 350–383. En feltstudie av 51 team viste en sammenheng mellom trygghet og læringsatferd. | Åpen kartlegging uten skjult prestasjonsmåling; trygghet er ikke en garanti om ærlighet eller årsakseffekt i alle team. |
+| Vanedannelse | Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., Wardle, J. (2010). [How are habits formed: Modelling habit formation in the real world](https://doi.org/10.1002/ejsp.674). European Journal of Social Psychology 40, 998–1009. Stor variasjon i tid til automatisert vane (modellert 18–254 dager). | 30 dager er evalueringspunkt, ikke dokumentert tid til etablering av arbeidsvaner. Studien undersøkte hverdagsvaner, ikke organisatorisk innføring. |
+| Hvis–så-planer | Gollwitzer, P. M. & Sheeran, P. (2006). [Implementation Intentions and Goal Achievement: A Meta-analysis of Effects and Processes](https://doi.org/10.1016/S0065-2601(06)38002-1). Advances in Experimental Social Psychology 38, 69–119. Oversikten fant støtte for konkrete situasjon–handling-planer. | Formuler «Når X skjer, starter jeg med Y». Effekten avhenger av kontekst og gjennomføring. |
+| Verdistrømskartlegging | Lean Enterprise Institute. [Value Stream Mapping](https://www.lean.org/lexicon-terms/value-stream-mapping/). Faglig metodebeskrivelse av nå- og framtidig flyt for materiale og informasjon. | D3, T4, B1 visualiserer hele flyt og venting. Dette er en faglig lærekilde, ikke en effektstudie. |
+| AI i kundestøtte | Brynjolfsson, E., Li, D. & Raymond, L. (2025). [Generative AI at Work](https://www.gsb.stanford.edu/faculty-research/publications/generative-ai-work). Quarterly Journal of Economics 140(2), 889–942. Feltstudien av 5 172 medarbeidere fant i snitt 15 % flere saker løst per time, men store forskjeller; de mest erfarne hadde mindre gevinst og noe redusert kvalitet. | Ikke overfør 15 % som budsjettforutsetning. Mål egen oppgave inkludert kvalitetskontroll og ressursbruk. |
+| AI i kunnskapsarbeid | Dell’Acqua, F. mfl. (2026). [Navigating the Jagged Technological Frontier](https://doi.org/10.1287/orsc.2025.21838). Organization Science 37(2), 403–423. Feltforsøk med konsulenter viste at KI kunne forbedre eller svekke prestasjon avhengig av hvilken oppgave som ble prøvd. [Forfatterversjon](https://www.hbs.edu/ris/Publication%20Files/dell-acqua-et-al-2026-navigating-the-jagged-technological-frontier_5c589c8c-fbb5-458f-b285-c944746cd717.pdf). | Test relevante unntak og faglig fasit før utrulling. Funnene gjelder bestemte modeller, oppgaver og utvalg. |
+
+## Hva som må testes lokalt
+- Er utvalget representativt? Har vi sammenlignbare oppgaver og risiko før/etter?
+- Gir ny metode faktisk bedre mottakerutfall og kvalitet, eller bare mer aktivitet?
+- Ble tiden faktisk flyttet til avtalt verdiarbeid? Har andre fått økt belastning?
+- Opprettholdes kvaliteten etter innføring, og ved unntak eller nøkkelpersonfravær?
+- Kan en kollega demonstrere metoden selvstendig, og er vedlikeholdsansvaret tydelig?
+
+Kildegrunnlag: tilgjengelige sammendrag, publikasjonsoppføringer og faglige beskrivelser. Ingen påstand om at hele Den Beste Versjonen er vitenskapelig validert eller at forskning fastsetter en bestemt økonomisk gevinst.
+
+## Utvidelse v1.2 – organisasjonslæring og selvstendig videreføring
+
+Målrettet kildesøk 14. desember 2026. Nyere oversikter og undersøkelser sammenholdes med etablert forskning. Kildene viser ikke at akkurat denne skillen, en bestemt ambassadørmodell eller et fast oppfølgingsintervall har dokumentert effekt. Flere oversikter gjelder helsetjenester; overfør prinsipper forsiktig og prøv dem lokalt.
+
+| Tema | Kilde og funn | Praktisk konsekvens og begrensning |
+|---|---|---|
+| Læringssløyfe og varighet | Lane, C. mfl. (2026). [Learning health system for implementation, scale-up, and sustainment](https://doi.org/10.1186/s13012-025-01482-z). Implementation Science 21, 13. Systematisk syntese av 96 veiledningsdokumenter kobler kunnskap, praktisk prøving, data, evaluering og nye beslutninger til kapasitet og styring. | Lukk sløyfen: velg å videreføre, endre eller stanse. Syntese av veiledning, ikke effektstudie av en bestemt virksomhetsmetode. |
+| Ambassadørrolle | Pettersen, S., Eide, H. & Berg, A. (2024). [The role of champions in the implementation of technology in healthcare services](https://doi.org/10.1186/s12913-024-10867-7). BMC Health Services Research 24, 456. En systematisk oversikt over 23 studier peker på forankring, kompetanse, avklart mandat og tidsressurser. | Gi tid, opplæring, støtte og reserve. Ikke anta at entusiasme er nok; kontekst og rolle varierer. |
+| Forberedelse og effekt av ambassadører | Jolliffe, L. mfl. (2025). [Training and education provided to local change champions within implementation trials](https://doi.org/10.1186/s13012-025-01416-9). Implementation Science 20, 8. Oversikt over 15 klyngerandomiserte forsøk fant mangelfull rapportering av forberedelse og læringsutfall. Lüchinger, R. mfl. (2025). [Implementing collaborative practices in healthcare settings using champions](https://doi.org/10.1186/s13012-025-01463-2). Implementation Science 20, 48. Kartleggingsoversikt fant svak kunnskap om blant annet utvelgelse, opplæring og effekt. | Ambassadør er en mulig strategi, ikke nødvendig eller tilstrekkelig. Prøv faktisk veiledning og mottakerens utfall; ingen fast standard for hvem som automatisk er kvalifisert. |
+| Overføring og arbeidsmiljø | Hughes, A. M. mfl. (2020). [The Role of Work Environment in Training Sustainment](https://doi.org/10.1177/0018720819845988). Human Factors. Metaanalyse av støtte fra kolleger, ledere og organisasjonen i overføring og vedlikehold av læring. | Undersøk vilkår, hjelp og anledning til å bruke metoden, ikke bare individuell kunnskap. Støtteforhold er ikke en garanti for hver virksomhet. |
+| Refleksjon og tilbakemelding | Tannenbaum, S. I. & Cerasoli, C. P. (2013). [Do team and individual debriefs enhance performance?](https://doi.org/10.1177/0018720812448394). Human Factors. Metaanalyse finner støtte for strukturert refleksjon etter handling. Ivers, N. mfl. (2025). [Audit and feedback: effects on professional practice](https://doi.org/10.1002/14651858.CD000259.pub4). Cochrane-oversikt med varierende effekt av tilbakemelding på klinisk praksis. | Kort refleksjon med handling, oppfølging og eier; velg meningsfulle resultatmål. Kliniske funn legitimerer ikke overvåking eller rangering av ansatte; prosenttall overføres ikke til forretningsmål. |
+| KI og ferdighetsdannelse | Bastani, H. mfl. (2025). [Generative AI without guardrails can harm learning](https://doi.org/10.1073/pnas.2422633122). PNAS 122(26). Feltforsøk i skolematematikk viste at bedre oppgaveprestasjon med generativ KI ikke automatisk ga bedre ferdigheter når KI ble fjernet; læringsrettet støtte dempet problemet. Shen, J. H. & Tamkin, A. (2026). [How AI Impacts Skill Formation](https://arxiv.org/abs/2601.20245). Preprint, leverandørtilknyttet forsøk på læring av et programmeringsbibliotek: KI-assistanse kunne svekke forståelse og feilsøking; interaksjonsmåten hadde betydning. | Skill produkt fra kompetanse og prøv faglig kontroll, forklaring og nye tilfeller. Skolematematikk og programmering er avgrensede domener; preprint er ikke fagfellevurdert her. Ikke krev at alle jobber uten KI eller normalt godkjente hjelpemidler. |
+
+### Originalpremisser fra v9 – hva beholdes, utfordres og prøves?
+
+Kilde: Øyvin Domaas, *Den Beste Versjonen*, v9, avsnittene om adopsjonsreisen, Ambassadørmodellen og Den interne motoren (særlig kapitlene rundt s. 56–59). Dette er en kritisk metodebearbeiding, ikke en gjengivelse eller evaluering av forfatterens fulle bok.
+
+| Premiss | V1.2: kritisk operasjonalisering |
+|---|---|
+| Personfasen som start for spredning | Behold individuell innsikt når nyttig; ikke krev lineær D→T→B hvis systemårsak er kjent. |
+| Ambassadøren driver neste kollega videre | Mulig mekanisme, men faglig mestring er ikke alene veilederkompetanse; avklar rolle, tid, støtte, backup og mottakerens faktisk utfall. |
+| Ambassadør er ikke et ekstra prosjekt eller en ekstra rolle | Behold integrering i eksisterende arbeid. Anerkjenn likevel arbeidsinnsats, mandat og kapasitet; ingen gratis skjult ekstrajobb. |
+| Forsterkning ved å lære bort; 80 % som mestringstegn | Forklar tilbake er læringsstøtte, ikke bevis på trygg utførelse; prøv ny relevant situasjon og senere bruk. Terskel avhenger av risiko og kontrollkrav. |
+| Intern restart til det sitter | Behold muligheten til å starte på nytt; gjenoppta der årsaken ligger, med alternativ om pause eller stopp. Intern tid, belastning og alternativkostnad er reell. |
+| Motstand og forskjeller i adopsjon | Bruk dem som informasjon om vilkår og metode; ikke anta motiv, personlighet eller politisk agenda. |
+| Kontinuerlig forbedring som vekstambisjon | Behold læringssløyfen; ingen matematisk garanti om 1 % ukentlig gevinst. Færre tiltak, tilpasning eller avvikling kan være riktig. |
+
+De to nye referansene og videreføringskortet er designvalg, inspirert av kunnskapsgrunnlaget, ikke forskningsvaliderte instrumenter. Utprøv lokalt: klarer en annen person å gjenskape og kontrollere resultatet, oppdage og eskalere avvik, og fortsette ved naturlig anledning? Er mottakerens verdi ivaretatt og ressursbelastningen rimelig? Kan organisasjonen både spre og forkaste metoder ut fra data?
